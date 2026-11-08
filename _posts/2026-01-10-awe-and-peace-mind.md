@@ -2,7 +2,7 @@
 layout: post
 title:  "敬畏之心与稳定之心"
 date:   2026-01-10 22:05:53 +0800
-categories: 阅读随笔
+categories: 阅读
 ---
 
 ## 敬畏之心

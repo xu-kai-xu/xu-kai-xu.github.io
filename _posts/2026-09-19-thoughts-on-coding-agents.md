@@ -2,7 +2,7 @@
 layout: post
 title:  "对大语言模型的一些思考"
 date:   2026-09-19 10:05:53 +0800
-categories: 随笔
+categories: 技术
 ---
 
 # 对大语言模型的一些思考

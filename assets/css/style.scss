@@ -1,0 +1,119 @@
+---
+---
+
+@import "minima";
+
+/* 油画质感主题 */
+body {
+  background-color: #f5eede;
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(214, 183, 130, 0.18), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(160, 120, 80, 0.15), transparent 55%);
+  color: #3b3025;
+  font-family: Georgia, "Songti SC", "SimSun", serif;
+}
+
+.site-header {
+  background: rgba(245, 238, 222, 0.92);
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid #d8c9a8;
+}
+
+.site-title, .site-title:visited {
+  color: #5a3d1e;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.site-nav .page-link {
+  color: #6b5233;
+}
+
+.post-list li {
+  background: #faf5e9;
+  border: 1px solid #e3d6b8;
+  border-radius: 6px;
+  padding: 12px 18px;
+  margin-bottom: 16px;
+  box-shadow: 3px 4px 10px rgba(90, 61, 30, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.post-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 6px 14px rgba(90, 61, 30, 0.2);
+}
+
+.post-link, .post-link:visited {
+  color: #5a3d1e;
+}
+
+.post-meta {
+  color: #9a7c4f;
+}
+
+h1, h2, h3 {
+  color: #4a3418;
+  font-weight: 700;
+}
+
+a {
+  color: #8a5a1e;
+}
+
+a:visited {
+  color: #7a5a3a;
+}
+
+a:hover {
+  color: #b07a2e;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #d8c9a8;
+}
+
+blockquote {
+  border-left: 4px solid #c9a86a;
+  color: #6b5233;
+  background: rgba(214, 183, 130, 0.12);
+  padding: 8px 16px;
+  font-style: italic;
+}
+
+.site-footer {
+  border-top: 1px solid #d8c9a8;
+  background: rgba(232, 220, 196, 0.5);
+  color: #7a6540;
+}
+
+/* 关于页邮箱图标 */
+.email-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.email-with-icon svg {
+  fill: #8a5a1e;
+  vertical-align: middle;
+}
+
+/* 文章分类标签 */
+.post-category {
+  display: inline-block;
+  font-size: 13px;
+  color: #7a5a3a;
+  background: rgba(214, 183, 130, 0.25);
+  border: 1px solid #d8c9a8;
+  border-radius: 10px;
+  padding: 1px 10px;
+  margin: 0 6px 4px 0;
+}
+
+.post-category:hover {
+  background: rgba(214, 183, 130, 0.45);
+  color: #5a3d1e;
+  text-decoration: none;
+}

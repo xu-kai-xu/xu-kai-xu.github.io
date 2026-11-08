@@ -21,6 +21,9 @@ layout: default
             {{ post.title | escape }}
           </a>
         </h3>
+        {%- for category in post.categories -%}
+          <a class="post-category" href="{{ '/categories/' | append: category | relative_url }}/">{{ category }}</a>
+        {%- endfor -%}
         {%- if site.show_excerpts -%}
           {{ post.excerpt }}
         {%- endif -%}
