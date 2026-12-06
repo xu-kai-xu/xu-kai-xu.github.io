@@ -31,12 +31,12 @@ github_username:  xu-kai-xu
 theme: minima
 header_pages:
   - about.markdown
-  - categories/随笔.md
-  - categories/阅读.md
-  - categories/经济.md
-  - categories/技术.md
-  - categories/翻译.md
-  - categories/逻辑训练.md
+  - categories/essays.md
+  - categories/reading.md
+  - categories/economics.md
+  - categories/tech.md
+  - categories/translation.md
+  - categories/logic-training.md
 plugins:
   # - jekyll-feed
   - jekyll-paginate

@@ -2,7 +2,7 @@
 layout: post
 title:  "“真理多走一步，就会变成谬误”的例子"
 date:   2026-04-11 12:05:53 +0800
-categories: 逻辑训练
+categories: logic-training
 ---
 
 # “真理多走一步，就会变成谬误”的例子

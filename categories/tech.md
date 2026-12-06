@@ -1,6 +1,6 @@
 ---
 layout: category
 title: 技术
-category: 技术
-permalink: /技术/
+category: tech
+permalink: /tech/
 ---

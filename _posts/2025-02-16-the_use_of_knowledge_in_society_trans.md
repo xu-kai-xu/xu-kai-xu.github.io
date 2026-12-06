@@ -2,7 +2,7 @@
 layout: post
 title:  "the use of knowledge in society 中文翻译"
 date:   2025-02-16 23:05:53 +0800
-categories: 翻译
+categories: translation
 ---
 
 # the use of knowledge in society 中文翻译

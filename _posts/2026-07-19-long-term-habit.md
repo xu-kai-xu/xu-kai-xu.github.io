@@ -2,7 +2,7 @@
 layout: post
 title:  "如何培养长期的习惯"
 date:   2026-07-19 11:05:53 +0800
-categories: 随笔
+categories: essays
 ---
 
 # 如何培养长期的习惯

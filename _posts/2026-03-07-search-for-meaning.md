@@ -2,7 +2,7 @@
 layout: post
 title:  "自我实现与自我超越"
 date:   2026-03-07 10:05:53 +0800
-categories: 阅读
+categories: reading
 ---
 
 # 自我实现与自我超越

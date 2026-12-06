@@ -22,7 +22,8 @@ layout: default
           </a>
         </h3>
         {%- for category in post.categories -%}
-          <a class="post-category" href="{{ '/' | append: category | relative_url }}/">{{ category }}</a>
+          {%- assign category_label = site.data.categories[category] | default: category -%}
+          <a class="post-category" href="{{ '/' | append: category | relative_url }}/">{{ category_label }}</a>
         {%- endfor -%}
         {%- if site.show_excerpts -%}
           {{ post.excerpt }}

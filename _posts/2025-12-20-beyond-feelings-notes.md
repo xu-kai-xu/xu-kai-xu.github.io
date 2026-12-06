@@ -2,7 +2,7 @@
 layout: post
 title:  "beyond feelings 阅读笔记（1）"
 date:   2025-12-20 10:05:53 +0800
-categories: 阅读
+categories: reading
 ---
 
 # 第一章 你是谁 who are you
