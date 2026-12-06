@@ -2,7 +2,7 @@
 layout: post
 title:  "谬误是什么"
 date:   2026-12-06 10:05:53 +0800
-categories: 谬误
+categories: 逻辑训练
 ---
 
 

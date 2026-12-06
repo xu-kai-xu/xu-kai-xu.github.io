@@ -2,7 +2,7 @@
 layout: post
 title:  "肯定后件谬误"
 date:   2026-12-06 9:05:53 +0800
-categories: 谬误
+categories: 逻辑训练
 ---
 
 # 肯定后件谬误
