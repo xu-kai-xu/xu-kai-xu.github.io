@@ -2,7 +2,7 @@
 layout: post
 title:  "在 Omarchy 上给《丝之歌》安装 Mod"
 date:   2026-12-20 11:35:00 +0800
-categories: tech
+categories: game
 ---
 
 # 在 Omarchy 上给《丝之歌》安装 Mod

@@ -35,6 +35,7 @@ header_pages:
   - categories/reading.md
   - categories/economics.md
   - categories/tech.md
+  - categories/game.md
   - categories/translation.md
   - categories/logic-training.md
 plugins:
